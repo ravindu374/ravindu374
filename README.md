@@ -1,125 +1,111 @@
 <h1 align="center">Hi 👋, I'm Ravindu Lakshan</h1>
-<h3 align="center">AI / ML Engineer · Data Engineering Enthusiast · Undergraduate (ENTC)</h3>
 
-<div align="center">
-  <img width="260px" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" />
-</div>
+<h3 align="center">
+AI / ML Engineer · Data Engineering · Agentic AI · Computer Vision
+</h3>
 
----
-
-## 👨‍💻 About Me
-
-- 🎯 Focused on **Artificial Intelligence, Machine Learning, and Data Engineering**
-- 🤖 Building **end-to-end AI systems**, from data pipelines to model deployment
-- 📊 Experienced in **data preprocessing, feature engineering, model training, and evaluation**
-- 🧠 Strong interest in **deep learning, computer vision, and intelligent systems**
-- ⚡ Passionate about combining **AI with real-world engineering applications**
-
----
-
-## 🚀 What I’m Working On
-
-- 🔹 Designing **data pipelines and ETL workflows** for scalable systems  
-- 🔹 Building **RAG-based AI systems** using vector search and embeddings  
-- 🔹 Developing **machine learning models** for real-world datasets  
-- 🔹 Exploring **MLOps concepts** (model versioning, CI/CD, deployment strategies)  
-- 🔹 Applying AI in **IoT, signal processing, and embedded systems**
-
----
-
-## 🧩 Core Skills
-
-### 🧠 AI / Machine Learning
-- Deep Learning (CNNs, ANN)
-- Computer Vision (OpenCV)
-- Model Evaluation & Optimization
-- Feature Engineering & Data Preprocessing
-
-### 📊 Data Engineering
-- Data Pipelines (Batch & Streaming Concepts)
-- Data Cleaning & Transformation
-- Working with Structured & Semi-structured Data
-- ETL Workflow Design
-- Data Storage Concepts (SQL / NoSQL)
-
-### ⚙️ Tools & Technologies
-- Python (NumPy, Pandas, Scikit-learn)
-- PyTorch, TensorFlow
-- FAISS (Vector Search / Semantic Retrieval)
-- Git & Version Control
-
----
-
-## 🌐 Other Engineering Experience
-
-- 📡 Wireless Communication & Signal Processing  
-- 🔌 Embedded Systems (Arduino, ESP32, Raspberry Pi)  
-- 🌡️ IoT Systems & Smart Automation  
-- 📻 Software Defined Radio (SDR)  
-- 🖥️ Basic Frontend Development (React, JS dashboards)  
-
----
-
-## 📂 Featured Areas of Work
-
-- 🔹 AI-powered applications (Computer Vision, ML systems)
-- 🔹 Data-driven engineering solutions
-- 🔹 IoT + AI integrated systems
-- 🔹 Backend logic for intelligent applications
-
----
-
-## 📫 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/ravindu-lakshan-247a30284/" target="blank">
-    <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/linkedin-app-icon.png" height="35" width="35" />
+<p align="center">
+  <a href="https://github.com/ravindu374">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=Building+end-to-end+AI+systems;Exploring+agentic+AI+and+multi-agent+systems;Working+with+RAG%2C+vision%2C+and+MLOps;Connecting+AI+with+real-world+engineering" alt="Typing SVG" />
   </a>
-  <a href="https://github.com/ravindu374" target="blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" height="35" width="35" />
-  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ravindu374?tab=followers"><img src="https://img.shields.io/github/followers/ravindu374?label=Followers&style=for-the-badge&logo=github&color=0A66C2" alt="GitHub followers" /></a>
+  <a href="https://github.com/ravindu374"><img src="https://img.shields.io/github/stars/ravindu374?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&color=24292F" alt="GitHub stars" /></a>
+  <a href="https://www.linkedin.com/in/ravindu-lakshan-247a30284/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ravindu374&style=for-the-badge&color=blue&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
 
-## 🛠️ Languages and Tools
+## About Me
 
-<p align="left"> 
-  <!-- Core -->
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
+- Undergraduate Electronic and Telecommunication Engineering student with a strong focus on **AI, machine learning, and data engineering**.
+- Build practical systems across **RAG, vision-language models, multi-agent AI, data pipelines, and MLOps**.
+- Interested in turning experimental models into reliable, end-to-end engineering solutions.
+- Combine software, embedded systems, signal processing, and AI to solve real-world problems.
 
-  <!-- AI/ML -->
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
+## Featured Work
 
-  <!-- Data / Backend -->
-  <img src="https://skillicons.dev/icons?i=mongodb" />
+| Project | Highlights | Tech |
+|---|---|---|
+| [Multi-Agent Incident Response](https://github.com/ravindu374/multi-agent-incident-response) | Adaptive incident routing across specialist agents using the A2A protocol, expected-loss planning, guardrails, and experience memory. | Python, A2A, LLMs |
+| [RAG Chatbot](https://github.com/ravindu374/rag-chatbot) | Retrieval-augmented chatbot with PDF/TXT ingestion, GPU embeddings, FAISS search, and TinyLlama generation. | Python, FAISS, Transformers |
+| [LoRA / DoRA and Tool-Calling Experiments](https://github.com/ravindu374/lora-dora-vlm-toolcalling) | Vision-language adapter analysis and LoRA tool-calling experiments with measurable benchmarks and failure analysis. | PyTorch, PEFT, Colab |
+| [SAM2 Object Removal](https://github.com/ravindu374/Vision-Based-Object-Removal-Application-using-SAM2) | Interactive object selection, SAM2 segmentation, and Telea inpainting for practical image editing. | Python, SAM2, OpenCV |
 
-  <!-- Web -->
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react" />
+## What I'm Working On
 
-  <!-- Tools -->
-  <img src="https://skillicons.dev/icons?i=git,figma,arduino" />
+- Designing **adaptive multi-agent systems** with routing, guardrails, and memory.
+- Building **retrieval-augmented applications** using embeddings, vector search, and local or hosted LLMs.
+- Researching **parameter-efficient fine-tuning** for vision-language models and agents.
+- Developing **computer vision pipelines** for segmentation and image restoration.
+- Learning **MLOps** practices such as experiment tracking, model versioning, CI/CD, and deployment.
+
+## Core Skills
+
+### AI and Machine Learning
+
+- Deep learning, CNNs, and vision-language models
+- LoRA and DoRA parameter-efficient fine-tuning
+- Computer vision with OpenCV and segmentation models
+- RAG, embeddings, vector databases, and semantic retrieval
+- Model evaluation, optimization, and reproducible experiments
+
+### Data and Engineering
+
+- Python, NumPy, Pandas, and Scikit-learn
+- Data cleaning, feature engineering, and preprocessing
+- ETL concepts and data pipeline design
+- SQL and NoSQL data storage
+- REST APIs and modular Python applications
+
+### Systems and Embedded Engineering
+
+- Arduino, ESP32, and Raspberry Pi
+- IoT systems and smart automation
+- Wireless communication and signal processing
+- Software-defined radio
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,react,javascript,html,css&theme=dark" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=git,docker,linux,arduino,raspberrypi&theme=dark" />
 </p>
 
----
+## GitHub Analytics
 
-## 📊 GitHub Stats
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ravindu374&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravindu374&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top languages" />
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ravindu374&style=flat-square&color=blue" alt=""/>
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ravindu374&theme=github-dark&hide_border=true" alt="GitHub streak" />
+</p>
 
----
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ravindu374&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
+</p>
 
-|![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ravindu374&theme=github_dark)|![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ravindu374&theme=github_dark)|![](https://github-readme-streak-stats.herokuapp.com?user=ravindu374&theme=dark)|
-|---|---|---|
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravindu374&theme=github-compact&hide_border=true" alt="GitHub activity graph" />
+</p>
 
----
+## Connect
 
-|[![](https://github-readme-activity-graph.vercel.app/graph?username=ravindu374&theme=github-compact)](https://github.com/ravindu374/github-readme-activity-graph)|
-|---|
+<p align="center">
+  <a href="https://github.com/ravindu374"><img src="https://img.shields.io/badge/GitHub-ravindu374-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/ravindu-lakshan-247a30284/"><img src="https://img.shields.io/badge/LinkedIn-Ravindu_Lakshan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
----
-
-|![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ravindu374&theme=github_dark)|![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ravindu374&theme=github_dark)|![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ravindu374&theme=github_dark)|
-|---|---|---|
+<p align="center">
+  <i>Building reliable AI systems, one experiment at a time.</i>
+</p>
